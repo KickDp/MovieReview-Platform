@@ -1,0 +1,102 @@
+.admin-page {
+  background: #141414;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column; 
+  gap: 30px;
+}
+
+.admin-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.admin-form {
+  flex: 1;
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-form h2 {
+  text-align: left;
+  color: #f5c518;
+}
+
+.admin-form input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+.admin-form button {
+  background: #f5c518;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.admin-form button:hover {
+  background: #d4a90c;
+}
+
+.admin-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.admin-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.movie-list-admin {
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.movie-list-admin h3 {
+  color: #f5c518;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.movie-card {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  border-bottom: 1px solid #333;
+  padding: 15px 0;
+}
+
+.movie-card:last-child {
+  border-bottom: none;
+}
+
+.movie-card h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #fff;
+}
+
+.movie-card p {
+  margin: 4px 0;
+  color: #aaa;
+  font-size: 14px;
+}

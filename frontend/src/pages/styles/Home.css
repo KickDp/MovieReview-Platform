@@ -1,0 +1,64 @@
+.home {
+  color: white;
+  padding: 20px;
+  background: #141414;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.home h2 {
+  font-size: 24px;
+  margin: 20px 0 10px;
+  color: #f5c518;
+}
+
+/* Show up to 5 cards per row */
+.movie-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.movie-card {
+  background: #1f1f1f;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #fff;
+  transition: transform .25s ease, box-shadow .25s ease;
+  will-change: transform;
+}
+
+.movie-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.5);
+}
+
+/* Poster fills the card, classic 2:3 movie aspect */
+.movie-card img,
+.movie-card .pic {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+/* Meta under the poster */
+.movie-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 10px 10px 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.movie-card p {
+  margin: 0 10px 10px;
+  font-size: 13px;
+  color: #bbb;
+}
+
+/* Small screens: gracefully reduce columns */
+@media (max-width: 1200px) { .movie-row { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 900px)  { .movie-row { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px)  { .movie-row { grid-template-columns: repeat(2, 1fr); } }

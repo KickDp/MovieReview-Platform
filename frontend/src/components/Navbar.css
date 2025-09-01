@@ -1,0 +1,64 @@
+.navbar {
+  background-color: #000;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo a {
+  color: #f5c518;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar-links a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #f5c518;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-username {
+  margin-right: 15px;
+  color: #f5c518;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar-auth {
+  margin-right: 15px;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar-auth:hover {
+  color: #f5c518;
+}
+
+.logout-btn {
+  background-color: #e50914; 
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #b00610;
+}
